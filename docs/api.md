@@ -5,7 +5,7 @@ AWTRIX 3 is **content-driven**: the clock doesn't run app logic itself — you p
 notifications. That's why it pairs so well with Home Assistant / Node-RED / any script.
 
 > This is a high-level map. The **authoritative reference is the official docs**:
-> AWTRIX 3 → https://blueforcer.github.io/awtrix3/ · AWTRIX Light → https://blueforcer.github.io/awtrix-light/
+> AWTRIX 3 → https://blueforcer.github.io/awtrix3/ (AWTRIX Light's docs site is offline; AWTRIX 3 supersedes it)
 
 ## Two channels, same JSON
 - **HTTP** — POST JSON to `http://<clock-ip>/api/...` (e.g. `/api/custom`, `/api/notify`, `/api/settings`).

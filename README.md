@@ -26,7 +26,8 @@ turns it into a programmable pixel display driven by your smart home.
 | **AWTRIX 3** | current community firmware (Blueforcer), ESP32-only | **recommended** — MQTT/HTTP API, HA discovery |
 | **ESPHome** | roll-your-own YAML firmware | you already live in ESPHome |
 
-> "AWTRIX **Lite**" = **AWTRIX Light**, the predecessor to AWTRIX 3. Official docs for both are linked below.
+> "AWTRIX **Lite**" = **AWTRIX Light**, the predecessor to AWTRIX 3. Its standalone docs site is offline
+> now — **AWTRIX 3 is the maintained path** and what this repo recommends.
 
 ## Contents
 - **[docs/hardware.md](docs/hardware.md)** — TC001 specs (matrix, ESP32, sensors, battery, buttons)

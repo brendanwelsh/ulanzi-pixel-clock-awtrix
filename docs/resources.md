@@ -5,8 +5,8 @@ Every official doc, repo, and notable community link in one place.
 ## Official — AWTRIX firmware
 - **AWTRIX 3** (current firmware): https://github.com/Blueforcer/awtrix3
 - **AWTRIX 3 docs:** https://blueforcer.github.io/awtrix3/
-- **AWTRIX Light** (predecessor / "AWTRIX Lite"): https://github.com/Blueforcer/awtrix-light
-- **AWTRIX Light docs:** https://blueforcer.github.io/awtrix-light/
+- **AWTRIX Light** (predecessor / "AWTRIX Lite") — repo, docs in README/wiki: https://github.com/Blueforcer/awtrix-light
+  _(its old standalone docs site is offline; superseded by AWTRIX 3 — prefer the AWTRIX 3 docs)_
 - **AWTRIX Discord** (5000+): https://discord.gg/cyBCpdx
 - **Flows / automations hub:** https://flows.blueforcer.de/
 

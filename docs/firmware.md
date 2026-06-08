@@ -11,8 +11,9 @@ and you can always flash back to it.
 ## 2. AWTRIX Light — the original community firmware (predecessor)
 By **Blueforcer**. The firmware that made the TC001 famous with the smart-home crowd. It's **superseded
 by AWTRIX 3** — prefer AWTRIX 3 for new setups — but AWTRIX Light is still out there and documented.
-- Repo: https://github.com/Blueforcer/awtrix-light
-- Docs: https://blueforcer.github.io/awtrix-light/ (this is the "AWTRIX Lite" documentation)
+- Repo (docs live in the README / wiki): https://github.com/Blueforcer/awtrix-light
+- Heads-up: AWTRIX Light's old standalone docs site is **offline** — it's been superseded by AWTRIX 3, so
+  use the AWTRIX 3 docs as your reference even if you stay on Light.
 
 ## 3. AWTRIX 3 — the current community firmware (recommended)
 By **Blueforcer**. **ESP32-only.** Boots to a rotating "App loop" (time · date · temperature · humidity)
