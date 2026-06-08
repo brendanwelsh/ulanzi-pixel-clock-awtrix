@@ -33,6 +33,14 @@ appears automatically. For richer control, add a community integration:
 AWTRIX speaks plain **MQTT/HTTP**, so it works with **IOBroker, FHEM, Node-RED**, and anything that can
 POST JSON or publish MQTT. AppDaemon users have shared ready-made app packs (see [community.md](community.md)).
 
+- **Node-RED:** the **[node-red-contrib-awtrix3](https://flows.nodered.org/node/node-red-contrib-awtrix3)**
+  node, plus ready-made flows for **[EVCC](https://github.com/larknafets/evcc-awtrix-node-red-flow)**
+  (solar / EV charging) and **[TeslaMate](https://github.com/larknafets/teslamate-awtrix-node-red-flow)**.
+- **Domoticz:** a Python plugin — **[galadril/Domoticz-AWTRIX3-Plugin](https://github.com/galadril/Domoticz-AWTRIX3-Plugin)**.
+- **openHAB:** an MQTT AWTRIX binding (`mqtt.awtrixlight`) in the add-on store.
+- **Browse them all:** the **[`awtrix3` GitHub topic](https://github.com/topics/awtrix3)** and the
+  **[AWTRIX org](https://github.com/orgs/awtrix/repositories)**.
+
 ## DIY / build-your-own
 - **adilinden-oss/awtrix3-diy** — AWTRIX 3 fork tuned for **self-built** matrix clocks —
   https://github.com/adilinden-oss/awtrix3-diy
